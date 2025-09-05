@@ -1,0 +1,14 @@
+Makefile
+README.md
+.git
+.gitignore
+*.iso
+*.zip
+*.tar.gz
+.env
+*.log
+logs/
+Dockerfile
+docker-compose.yml
+LICENSE
+**cache**
