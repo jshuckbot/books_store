@@ -11,6 +11,7 @@ services:
             - db_booksstore
     db_booksstore:
         image: postgres:16
+        restart: always
         volumes:
             - postgres_data:/var/lib/postgresql/data/
         environment:
