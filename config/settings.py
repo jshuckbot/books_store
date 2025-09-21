@@ -15,6 +15,10 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    # Сторонние
+    "crispy_forms",
+    "crispy_bootstrap5",
+    # Локальные
     "accountsapp.apps.AccountsappConfig",
     "pagesapp.apps.PagesappConfig",
 ]
@@ -100,3 +104,7 @@ AUTH_USER_MODEL = "accountsapp.CustomUser"  # Используем пользв�
 
 LOGIN_REDIRECT_URL = "home"  # перенаправление после входа пользователя
 LOGOUT_REDIRECT_URL = "home"
+
+# django-crispy-forms
+CRISPY_ALLOWED_TEMPLATE_PACKS = "bootstrap5"
+CRISPY_TEMPLATE_PACK = "bootstrap5"
