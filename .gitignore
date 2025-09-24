@@ -253,3 +253,4 @@ media/
 static/
 
 Makefile
+Dockerfile
