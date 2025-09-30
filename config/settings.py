@@ -33,6 +33,7 @@ INSTALLED_APPS = [
     # Локальные
     "accountsapp.apps.AccountsappConfig",
     "pagesapp.apps.PagesappConfig",
+    "booksapp.apps.BooksappConfig",
 ]
 
 MIDDLEWARE = [
