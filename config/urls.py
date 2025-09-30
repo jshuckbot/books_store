@@ -9,5 +9,6 @@ urlpatterns = [
     path("accountsapp/", include("allauth.urls")),
     # Локальные приложения
     # path("accountsapp/", include("accountsapp.urls")),
+    path("booksapp/", include("booksapp.urls")),
     path("", include("pagesapp.urls")),
 ]
