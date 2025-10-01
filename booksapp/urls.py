@@ -1,5 +1,8 @@
 from django.urls import path
 
-from booksapp.views import BookListView
+from booksapp.views import BookDetailView, BookListView
 
-urlpatterns = [path("", BookListView.as_view(), name="book_list")]
+urlpatterns = [
+    path("", BookListView.as_view(), name="book_list"),
+    path("<int:pk>", BookDetailView.as_view(), name="book_detail"),
+]
