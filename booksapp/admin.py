@@ -1,9 +1,16 @@
 from django.contrib import admin
 
-from booksapp.models import Book
+from booksapp.models import Book, Review
+
+
+class ReviewInline(admin.TabularInline):
+    model = Review
 
 
 class BookAdmin(admin.ModelAdmin):
+    inlines = [
+        ReviewInline,
+    ]
     list_display = (
         "title",
         "author",
