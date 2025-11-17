@@ -12,6 +12,7 @@ services:
         environment:
             - "DJANGO_SECRET_KEY=django-insecure-!l^*4!7-r1pu^ax%89j7iei3uv1mro*61ki@giaj#u!wo^eiq2"
             - "DJANGO_DEBUG=True"
+            - "HOST_IP=172.20.10.8"
 
     db_booksstore:
         image: postgres:16
